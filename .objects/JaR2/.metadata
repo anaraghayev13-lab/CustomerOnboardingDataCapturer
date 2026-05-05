@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome CRM",
+  "Type": "App",
+  "Id": "JaR2WouFcUeMEfAVOs9AWA",
+  "Reference": "Bprg_E2Am0GBchP-6J8d4w/JaR2WouFcUeMEfAVOs9AWA",
+  "Created": "2026-05-01T19:17:27.8923116Z",
+  "Updated": "2026-05-01T19:17:27.8923116Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Name": "Robot 2 Customer Onboarding Data Capturer",
+  "ProjectType": "Process",
+  "Description": "Uploads customer data from a spreadsheet into a web CRM and a desktop app, simultaneously",
+  "MainFile": "Main.xaml"
+}

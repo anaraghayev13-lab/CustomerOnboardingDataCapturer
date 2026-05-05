@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome CRM",
+  "Type": "Screen",
+  "Id": "zx8frvxox0i3pM8jTRSYNQ",
+  "Reference": "Bprg_E2Am0GBchP-6J8d4w/zx8frvxox0i3pM8jTRSYNQ",
+  "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/LuHK3mlXn0quhI1i7VqHAA",
+  "Created": "2026-05-01T19:17:28.1182117Z",
+  "Updated": "2026-05-01T19:17:28.1182117Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
