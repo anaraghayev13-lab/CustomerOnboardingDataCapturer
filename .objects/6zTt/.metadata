@@ -1,0 +1,12 @@
+﻿{
+  "Name": "The Automation Challenge  CRM App",
+  "Type": "App",
+  "Id": "6zTtMBQ8_UaFsjuX_3Hadg",
+  "Reference": "Bprg_E2Am0GBchP-6J8d4w/6zTtMBQ8_UaFsjuX_3Hadg",
+  "Created": "2026-05-05T18:48:46.4958797Z",
+  "Updated": "2026-05-05T18:48:46.4958797Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

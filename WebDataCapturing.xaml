@@ -124,7 +124,7 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[in_CustomerData]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="488,3059" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[in_CustomerData]" DisplayName="For Each Customer in dt_CustomerData" sap:VirtualizedContainerService.HintSize="488,3059" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
               <ui:ForEachRow.Body>
                 <ActivityAction x:TypeArguments="sd:DataRow">
                   <ActivityAction.Argument>
@@ -140,7 +140,7 @@
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="ObrLQVU63Ea1GVmztK3xYQ" DesignTimeRectangle="144, 511, 300, 51" ElementType="InputBox" ElementVisibilityArgument="Visible" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='input' class='bubble-element Input a1777926692055x1551' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="42b5908f-1fb5-484d-a18b-1aa32accbe3b" InformativeScreenshot="5c1e52204092a8780170013b0895fecc.jpg" IsResponsive="True" Reference="Bprg_E2Am0GBchP-6J8d4w/UeyqX5fHWE2EprrDal5iEQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="63, 511, 81, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='First:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='First:' /&gt;" Guid="a31bc121-6bb2-42fe-9d73-159bd890343c" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -161,7 +161,7 @@
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="Gj_yBE3wUkGpXe_ztLpE-A" DesignTimeRectangle="144, 574, 300, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='5' tag='INPUT' type='input' class='bubble-element Input a1777926692055x1551' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="64ad1bc6-bc3e-46fd-a099-1709e016e6aa" InformativeScreenshot="efe68953fa570672004e5af1c59d94e3.jpg" IsResponsive="True" Reference="Bprg_E2Am0GBchP-6J8d4w/QUKOiUPgH0qt_OanOseYbg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="63, 574, 81, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Last:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Last:' /&gt;" Guid="1558eb87-87f5-4e14-be29-d30df7600d6b" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -178,7 +178,7 @@
                         </uix:VerifyExecutionTypeIntoOptions>
                       </uix:NTypeInto.VerifyOptions>
                     </uix:NTypeInto>
-                    <If Condition="[CurrentRow(&quot;gender&quot;).ToString = &quot;Male&quot;]" DisplayName="If gender is male" sap:VirtualizedContainerService.HintSize="452,95" sap2010:WorkflowViewState.IdRef="If_1">
+                    <If Condition="[CurrentRow(&quot;gender&quot;).ToString = &quot;Male&quot;]" DisplayName="If gender is male" sap:VirtualizedContainerService.HintSize="452,629" sap2010:WorkflowViewState.IdRef="If_1">
                       <If.Then>
                         <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,245" sap2010:WorkflowViewState.IdRef="Sequence_4">
                           <sap:WorkflowViewStateService.ViewState>
@@ -212,7 +212,7 @@
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="Seb_9kGDpEmN0e2au5QjLQ" DesignTimeRectangle="677, 427, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='7' tag='INPUT' type='input' class='bubble-element Input a1777926692055x1551' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="e53de3df-35b1-4fa6-a3c8-a1c328db79fe" InformativeScreenshot="729e5ad1737fa12d5ea455372d5d7979.jpg" IsResponsive="True" Reference="Bprg_E2Am0GBchP-6J8d4w/urSxFnyxd0yqb3__GWTiGA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="545, 427, 132, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Address: ' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Address:' /&gt;" Guid="858aa4af-eab8-4256-9af2-e023c85f464c" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -233,7 +233,7 @@
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="hR9iL_JPHEGHht2qatV-oQ" DesignTimeRectangle="677, 490, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='8' tag='INPUT' type='input' class='bubble-element Input a1777926692055x1551' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="c3536269-2f30-495e-8782-dcd0ce21de3d" InformativeScreenshot="6a08059748679191cd7a19228f2ef53f.jpg" IsResponsive="True" Reference="Bprg_E2Am0GBchP-6J8d4w/D9F8qaYB0EamwiIrDfL5Wg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="545, 490, 132, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='City:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='City:' /&gt;" Guid="efa2287b-1035-4ac7-8d9b-068da0b52444" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -308,7 +308,7 @@
                       <uix:NSelectItem.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="M5ISIH_ryk2wm__b_cldPw" DesignTimeRectangle="677, 553, 250, 51" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='SELECT' type='' class='bubble-element Dropdown dropdown-chevron' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="f03f2efc-1476-47c1-b180-bb16a1632a2a" InformativeScreenshot="0329a0c65490919f8054e2d24cd37f9d.jpg" Reference="Bprg_E2Am0GBchP-6J8d4w/EZ1Geen5y0ezNYG2zlYNig" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="545, 553, 132, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='State:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='State:' /&gt;" Guid="762b774f-55c8-4289-aee2-8095d5841f81" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -319,7 +319,7 @@
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="-zyboGSoMk-xJEzpwDe1vA" DesignTimeRectangle="1142, 432, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='10' tag='INPUT' type='input' class='bubble-element Input a1777926692055x1551' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ba53aab6-8d6c-4295-9ac0-4775b319ac0b" InformativeScreenshot="bb1263b20d231be8af0f2764eec7fbac.jpg" IsResponsive="True" Reference="Bprg_E2Am0GBchP-6J8d4w/u1Wb3oDBjku_OglKIQV6jg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="1014, 432, 128, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Home:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Home:' /&gt;" Guid="2e68ae93-b417-4e65-86e3-c80eb6e58e9d" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -340,7 +340,7 @@
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="MTXx0s3360Cc3fK7VGOe0w" DesignTimeRectangle="1142, 495, 250, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tabindex='11' tag='INPUT' type='input' class='bubble-element Input a1777926692055x1551' aaname='' matching:tabindex='fuzzy' fuzzylevel:tabindex='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fcc3a3e6-8d52-4cce-b193-1a96afe1d7d4" InformativeScreenshot="1e623e55202139f7c4e8a72cf30cd004.jpg" IsResponsive="True" Reference="Bprg_E2Am0GBchP-6J8d4w/lzs0QvobY0qX2J_198w5fQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="1014, 498, 128, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Work:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Work:' /&gt;" Guid="0156a113-3ca1-45a4-b4dc-55f96d8d3538" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
@@ -361,7 +361,7 @@
                       <uix:NTypeInto.Target>
                         <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="KfSQPTs89kqaJJJFZ89pRA" DesignTimeRectangle="1613, 427, 251, 51" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='email' class='bubble-element Input a1777926692055x1551' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="98cbd901-a7a8-4f9d-8a58-44484852ccb2" InformativeScreenshot="ea40118029cb4d074aefb4321e19c617.jpg" IsResponsive="True" Reference="Bprg_E2Am0GBchP-6J8d4w/tF9WvT2dY0a4wdbagxTyKw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
                           <uix:TargetAnchorable.Anchors>
-                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                               <uix:Target DesignTimeRectangle="1484, 430, 129, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Personal:' class='content' tag='DIV' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Personal:' /&gt;" Guid="55c3fa41-0484-4e34-99ae-88b4e038edda" SearchSteps="FuzzySelector" />
                             </scg:List>
                           </uix:TargetAnchorable.Anchors>
