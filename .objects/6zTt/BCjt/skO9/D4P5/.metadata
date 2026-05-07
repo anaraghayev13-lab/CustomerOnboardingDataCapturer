@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Okay",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "D4P5nx_mzEy5hjGO_9EoNQ",
+  "Reference": "Bprg_E2Am0GBchP-6J8d4w/D4P5nx_mzEy5hjGO_9EoNQ",
+  "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/skO9phMPl0ygsPuoiRHpAA",
+  "Created": "2026-05-07T14:38:34.5696325Z",
+  "Updated": "2026-05-07T14:38:34.5696325Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

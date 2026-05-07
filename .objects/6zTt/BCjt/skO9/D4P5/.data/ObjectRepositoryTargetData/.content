@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3X57epN5MkaE0nm8Y1HmrQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="28f01112-8001-4a97-be10-f45ea681a37c" CvElementArea="225, 178, 112, 34" CvTextArea="267, 186, 27, 18" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="227, 179, 113, 35" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='2' title='OK' /&gt;" Guid="18ce0eaf-83bd-4d90-866f-b04772e85fee" ScopeSelectorArgument="&lt;wnd app='crm_desktop_app.exe' cls='#32770' title='Success' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="28f01112-8001-4a97-be10-f45ea681a37c" CvTextArea="101, 96, 213, 18" CvTextArgument="Customer added to the list." CvType="Text" DesignTimeRectangle="105, 96, 212, 23" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlid='65535' title='Customer added to the list.' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='Customer added to the list.' /&gt;" Guid="6a14f04f-e171-48d0-81bf-7c39d21fff20" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="db19f5cde660eebf83f346e82d24b12c.jpg" xmlns="">0vs3R-1w6lkWT8kVo6Pd9-Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
