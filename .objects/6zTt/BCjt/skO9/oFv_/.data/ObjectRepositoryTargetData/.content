@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ggkCGMaViEub2KB4Maklmg" Reference="Bprg_E2Am0GBchP-6J8d4w/oFv_oAWgSUuaQUz34nTA_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CvTextArgument="[CurrentRow(&quot;state&quot;).ToString]" DesignTimeRectangle="2, 1, 186, 243" ElementVisibilityArgument="Visible" FullSelectorArgument="&lt;wnd cls='TkChild' idx='3' /&gt;" Guid="dbc45558-aeaa-4113-aaf6-f5c85e899d69" ScopeSelectorArgument="&lt;wnd app='crm_desktop_app.exe' cls='TkTopLevel' title='popdown' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b2d2052d083b2a0091899e710213b6d5.jpg" xmlns="">0Zy4YGsmvAUm_kGB0vZ0KPA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Delaware",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "oFv_oAWgSUuaQUz34nTA_w",
+  "Reference": "Bprg_E2Am0GBchP-6J8d4w/oFv_oAWgSUuaQUz34nTA_w",
+  "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/skO9phMPl0ygsPuoiRHpAA",
+  "Created": "2026-05-07T20:04:42.3191379Z",
+  "Updated": "2026-05-07T20:04:42.3191379Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

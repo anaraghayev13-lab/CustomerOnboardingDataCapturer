@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click State",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Wm6JSIoK2ECFzmLR46_w2w",
+  "Reference": "Bprg_E2Am0GBchP-6J8d4w/Wm6JSIoK2ECFzmLR46_w2w",
+  "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/q-8RCkZMQkCgGxv8wo2DcQ",
+  "Created": "2026-05-07T20:47:09.7532507Z",
+  "Updated": "2026-05-07T20:47:09.7532507Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
