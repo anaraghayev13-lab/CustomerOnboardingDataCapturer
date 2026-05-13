@@ -1,13 +1,17 @@
 ﻿{
-  "Name": "TkChild(11)",
+  "Name": "Gender dropdown menu click",
   "Type": "Element",
+  "TaxonomyType": "Element",
   "Id": "3tKYQnZD70CJ8ox1ODDTZQ",
   "Reference": "Bprg_E2Am0GBchP-6J8d4w/3tKYQnZD70CJ8ox1ODDTZQ",
   "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/skO9phMPl0ygsPuoiRHpAA",
   "Created": "2026-05-06T18:46:50.3970884Z",
-  "Updated": "2026-05-06T18:46:50.3970884Z",
+  "Updated": "2026-05-12T17:44:57.4085492Z",
   "CreatedBy": [
     "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
     "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
   ]
 }

@@ -126,12 +126,12 @@
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click Clear All Rows button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="524,194" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="213c9487-fde4-4371-a455-0b9a05161ab8" Version="V5">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click Clear All Rows button" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="524,194" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="213c9487-fde4-4371-a455-0b9a05161ab8" Version="V5">
               <uix:NClick.Target>
                 <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="74joGfeKM0eX-zRnfscFPQ" DesignTimeRectangle="1826, 867, 47, 53" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tabindex='3' tag='BUTTON' /&gt;" Guid="06fc2ae1-7def-4956-877e-aa630edb230e" InformativeScreenshot="5df05caeea0f2c03aa8fc5dc0d333eaf.jpg" Reference="Bprg_E2Am0GBchP-6J8d4w/ZxLKSVuIN0OIkLmK6hIoGQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
               </uix:NClick.Target>
             </uix:NClick>
-            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Yes'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="524,194" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="213c9487-fde4-4371-a455-0b9a05161ab8" Version="V5">
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Yes'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="524,194" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="213c9487-fde4-4371-a455-0b9a05161ab8" Version="V5">
               <uix:NClick.Target>
                 <uix:TargetAnchorable BrowserURL="theautomationchallenge.com/crm" ContentHash="z1wVgihCUEOt8nlQIr5OAw" DesignTimeRectangle="988, 458, 179, 66" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Yes' tag='BUTTON' /&gt;" Guid="9c398f09-3f15-49a5-93fd-cb98f2993bca" InformativeScreenshot="7d5da781a459fb8241267a30ecb3496e.jpg" Reference="Bprg_E2Am0GBchP-6J8d4w/3LcmPUL70EK1XnyeCCZfpQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CRM' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
               </uix:NClick.Target>

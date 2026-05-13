@@ -1,13 +1,17 @@
 ﻿{
-  "Name": "TkChild(15)",
+  "Name": "State dropdown",
   "Type": "Element",
+  "TaxonomyType": "Element",
   "Id": "aEltCzOQVU6HKPDk5NhgWQ",
   "Reference": "Bprg_E2Am0GBchP-6J8d4w/aEltCzOQVU6HKPDk5NhgWQ",
   "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/skO9phMPl0ygsPuoiRHpAA",
   "Created": "2026-05-07T20:27:39.0996365Z",
-  "Updated": "2026-05-07T20:27:39.0996365Z",
+  "Updated": "2026-05-12T17:47:06.801378Z",
   "CreatedBy": [
     "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
     "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
   ]
 }

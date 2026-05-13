@@ -1,13 +1,17 @@
 ﻿{
-  "Name": "TkChild(14)",
+  "Name": "Click on State dropdown",
   "Type": "Element",
+  "TaxonomyType": "Element",
   "Id": "T6OQGFbZG0WM0e5Hc2xfXA",
   "Reference": "Bprg_E2Am0GBchP-6J8d4w/T6OQGFbZG0WM0e5Hc2xfXA",
   "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/skO9phMPl0ygsPuoiRHpAA",
   "Created": "2026-05-07T20:09:34.9018662Z",
-  "Updated": "2026-05-07T20:09:34.9018662Z",
+  "Updated": "2026-05-12T17:45:56.5775208Z",
   "CreatedBy": [
     "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
     "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
   ]
 }

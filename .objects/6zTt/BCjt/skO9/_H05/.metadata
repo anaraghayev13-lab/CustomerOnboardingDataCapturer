@@ -1,13 +1,17 @@
 ﻿{
-  "Name": "TkChild(10)",
+  "Name": "Add customer",
   "Type": "Element",
+  "TaxonomyType": "Element",
   "Id": "_H05RyBxiU-m5bbSPH4h6Q",
   "Reference": "Bprg_E2Am0GBchP-6J8d4w/_H05RyBxiU-m5bbSPH4h6Q",
   "ParentRef": "Bprg_E2Am0GBchP-6J8d4w/skO9phMPl0ygsPuoiRHpAA",
   "Created": "2026-05-06T16:49:42.5438062Z",
-  "Updated": "2026-05-06T16:49:42.5438062Z",
+  "Updated": "2026-05-12T17:44:32.902269Z",
   "CreatedBy": [
     "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
     "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
   ]
 }
