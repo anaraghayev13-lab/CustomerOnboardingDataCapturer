@@ -92,7 +92,7 @@
       <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1193,584.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1139,621.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="upr:IResource" Name="strExcelPath" />
       <Variable x:TypeArguments="sd:DataTable" Name="dtExcelFile" />
@@ -102,7 +102,7 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <ui:ReadRange Range="{x:Null}" AddHeaders="True" DataTable="[dtExcelFile]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="845,227" sap2010:WorkflowViewState.IdRef="ReadRange_2" SheetName="Sheet1" WorkbookPathResource="[LocalResource.FromPath(&quot;C:\Users\AnarAghayev\OneDrive - Harmony Public Schools\Documents\UiPath Project Portfolio\Robot 2 Customer Onboarding Data Capturer\Data\Customer_Data.xlsx&quot;)]" />
+    <ui:ReadRange Range="{x:Null}" AddHeaders="True" DataTable="[dtExcelFile]" DisplayName="Read Range Workbook" sap:VirtualizedContainerService.HintSize="845,227" sap2010:WorkflowViewState.IdRef="ReadRange_2" SheetName="Sheet1" WorkbookPath="C:\Users\aagha\Documents\UiPath\CustomerOnboardingDataCapturer\Data\Customer_Data.xlsx" />
     <Parallel sap:VirtualizedContainerService.HintSize="845,215" sap2010:WorkflowViewState.IdRef="Parallel_1">
       <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" DisplayName="WebDataCapturing - Invoke Workflow File (WebDataCapturing.xaml)" sap:VirtualizedContainerService.HintSize="377,145" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_3" UnSafe="False" WorkflowFileName="WebDataCapturing.xaml">
         <ui:InvokeWorkflowFile.Arguments>
